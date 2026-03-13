@@ -2,7 +2,8 @@ import React, { useEffect, useState } from 'react';
 import { View, Text, StyleSheet, ScrollView, Pressable } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useLocalSearchParams, useRouter } from 'expo-router';
-import { checkAndUnlockAchievements, isLessonCompleted } from '../services/achievements';
+import { checkAndUnlockAchievements } from '../services/achievements';
+import { markLessonComplete, isLessonComplete } from '../services/lessonCompletion';
 import { AchievementCelebration } from '../components/AchievementCelebration';
 import type { AchievementDefinition } from '../types/achievements';
 import { getLessonById } from '../data/lessons';
@@ -17,6 +18,40 @@ export default function LessonDetail() {
   const [celebration, setCelebration] = useState<AchievementDefinition | null>(null);
   const [saving, setSaving] = useState(false);
 
+  useEffect(() => {
+    if (id) {
+      isLessonComplete(String(id))
+        .then(setCompleted)
+        .catch((error) => console.error('Failed to load lesson status:', error));
+    }
+  }, [id]);
+
+  const handleCompleteLesson = async () => {
+    if (!id || !lesson || saving) return;
+    try {
+      setSaving(true);
+      
+      // Mark lesson as complete
+      await markLessonComplete(String(id));
+      setCompleted(true);
+      
+      // Trigger achievement check
+      const unlocks = await checkAndUnlockAchievements({
+        type: 'lesson_complete',
+        metadata: { lessonId: String(id), category: lesson.category },
+      });
+      
+      if (unlocks.length > 0) {
+        setCelebration(unlocks[0]);
+      }
+    } catch (error) {
+      console.error('Failed to record lesson completion:', error);
+      setCompleted(false);
+    } finally {
+      setSaving(false);
+    }
+  };
+
   if (!lesson) {
     return (
       <SafeAreaView style={styles.wrapper} edges={['top']}>
@@ -30,34 +65,6 @@ export default function LessonDetail() {
   const title = t(lesson.titleKey);
   const content = t(lesson.contentKey);
 
-  useEffect(() => {
-    if (id) {
-      isLessonCompleted(String(id))
-        .then(setCompleted)
-        .catch((error) => console.error('Failed to load lesson status:', error));
-    }
-  }, [id]);
-
-  const handleCompleteLesson = async () => {
-    if (!id || saving) return;
-    try {
-      setSaving(true);
-      setCompleted(true);
-      const unlocks = await checkAndUnlockAchievements({
-        type: 'lesson_complete',
-        metadata: { lessonId: String(id) },
-      });
-      if (unlocks.length > 0) {
-        setCelebration(unlocks[0]);
-      }
-    } catch (error) {
-      console.error('Failed to record lesson completion:', error);
-      setCompleted(false);
-    } finally {
-      setSaving(false);
-    }
-  };
-  
   return (
     <SafeAreaView style={styles.wrapper} edges={['top']}>
       <ScrollView style={styles.container} contentContainerStyle={styles.scrollContent}>

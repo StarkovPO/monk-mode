@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -1 /Users/p.starkov/work/monk-mode/ | grep -E \"\\\\.\\(json|yaml|md\\)$|^apps$|^\\\\.windsurf$|^\\\\.github$\")",
+      "Bash(/tmp/codebase_summary.txt:*)",
+      "Read(//tmp/**)",
+      "Bash(cd /Users/p.starkov/work/monk-mode/apps/mobile && grep -r \"useFocusEffect\\\\|@react-navigation/native\" node_modules/.package-lock.json 2>/dev/null | head -5; npm ls @react-navigation/native 2>/dev/null | head -5)",
+      "Bash(npx tsc:*)",
+      "Bash(node -e \"JSON.parse\\(require\\('fs'\\).readFileSync\\('/Users/p.starkov/work/monk-mode/apps/mobile/app/locales/de.json','utf8'\\)\\); console.log\\('OK'\\)\" 2>&1 | head -5)",
+      "Bash(python3 -c \"\nimport json\ntry:\n    with open\\('/Users/p.starkov/work/monk-mode/apps/mobile/app/locales/de.json', 'r'\\) as f:\n        json.load\\(f\\)\n    print\\('Valid JSON'\\)\nexcept json.JSONDecodeError as e:\n    print\\(f'Error: {e}'\\)\n    with open\\('/Users/p.starkov/work/monk-mode/apps/mobile/app/locales/de.json', 'r'\\) as f:\n        lines = f.readlines\\(\\)\n    line = lines[e.lineno - 1]\n    start = max\\(0, e.colno - 30\\)\n    end = min\\(len\\(line\\), e.colno + 30\\)\n    print\\(f'Context: ...{repr\\(line[start:end]\\)}...'\\)\n\" 2>&1)",
+      "Bash(cd /Users/p.starkov/work/monk-mode && python3 << 'PYEOF'\nwith open\\('apps/mobile/app/locales/de.json', 'rb'\\) as f:\n    data = f.read\\(\\)\n\ntext = data.decode\\('utf-8'\\)\n\nimport json\ntry:\n    json.loads\\(text\\)\n    print\\('JSON is already valid!'\\)\nexcept json.JSONDecodeError as e:\n    print\\(f'JSON error: {e}'\\)\n\n# Find all German typographic quotes\nfor i, ch in enumerate\\(text\\):\n    if ch == '\\\\u201e':\n        print\\(f'  pos {i}: open german quote'\\)\n    elif ch == '\\\\u201c':\n        print\\(f'  pos {i}: left double quote'\\)\n    elif ch == '\\\\u201d':\n        print\\(f'  pos {i}: right double quote \\(correct close\\)'\\)\nPYEOF)",
+      "Bash(python3 << 'PYEOF'\nimport json, os\nfor lang in ['en', 'ru', 'es', 'fr', 'de', 'ko']:\n    path = f'apps/mobile/app/locales/{lang}.json'\n    with open\\(path, 'r', encoding='utf-8'\\) as f:\n        try:\n            data = json.load\\(f\\)\n            keys = list\\(data.get\\('lessons', {}\\).keys\\(\\)\\)\n            print\\(f\"{lang}.json: OK \\({len\\(keys\\)} lesson keys\\)\"\\)\n        except json.JSONDecodeError as e:\n            print\\(f\"{lang}.json: BROKEN - {e}\"\\)\nPYEOF)"
+    ]
+  }
+}

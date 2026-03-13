@@ -9,5 +9,112 @@
     "lessons": "Lecciones",
     "activity": "Mi Actividad",
     "preset": "Ajustes Preestablecidos"
+  },
+  "lessons": {
+    "markAsComplete": "Marcar como completado",
+    "completed": "Completado",
+    "saving": "Guardando...",
+    "pageTitle": "Lecciones de meditación",
+    "categories": {
+      "beginner": "Principiante",
+      "intermediate": "Intermedio",
+      "advanced": "Avanzado"
+    },
+    "anapanasati": {
+      "title": "Guía práctica de meditación sobre la respiración",
+      "summary": "Entrena la habilidad de no hacer nada y permanecer presente cuando surgen reacciones.",
+      "content": "# Guía práctica de meditación sobre la respiración\n\n## La esencia de la práctica: El arte de «no hacer nada»\n\nLa meditación no es simplemente relajación — es el entrenamiento de una habilidad fundamental: la capacidad de no hacer nada y permanecer en el momento presente. Cuando el cuerpo se aquieta, las reacciones automáticas del cerebro (ansiedades, pensamientos, deseos) pueden intensificarse. Nuestra mente, al igual que nuestro cuerpo, necesita un entrenamiento deliberado; sin él, se convierte en una fuente de estrés. El objetivo de la práctica es aprender a no seguir los pensamientos automáticos, sino invertir la atención en la gestión del propio estado."
+    },
+    "stage1": {
+      "title": "Preparación y entrada en la práctica",
+      "summary": "Desacelera, escanea los seis sentidos, evalúa tu estado y suelta pasado y futuro.",
+      "content": "## Preparación y entrada en la práctica\n\nAntes de comenzar el ejercicio principal, es necesario preparar el cerebro (esto lleva de 10 segundos a 2 minutos):\n\n- **Desaceleración:** Siéntese erguido y tome la decisión interior de calmarse y permanecer en quietud.\n- **Escaneo (6 canales de percepción):** Recorra con su atención sus sentidos. Note los colores y las formas detrás de los ojos cerrados, escuche los sonidos o el silencio, tome conciencia de los olores y el sabor, sienta el contacto de su cuerpo con la superficie y la temperatura. Finalmente, dirija la atención a sus pensamientos y emociones, observándolos simplemente como objetos.\n- **Evaluación del estado:** Reconozca honestamente su estado de ánimo actual (alegría, irritación, apatía) y encuentre las zonas de tensión en su cuerpo.\n- **Soltar:** Deje ir mentalmente todos los pensamientos sobre el pasado y el futuro, trasladando el foco hacia el centro — hacia su respiración."
+    },
+    "posture": {
+      "title": "Posición correcta del cuerpo",
+      "summary": "Postura equilibrada: estable, despierta y relajada.",
+      "content": "## Posición correcta del cuerpo\n\nUna postura correcta crea la base fisiológica para la calma. El principio clave es el «término medio»: ni demasiado relajado (para no quedarse dormido) ni demasiado tenso (para no distraerse).\n\n- **En una silla:** Siéntese en un asiento plano con la espalda recta y sin apoyarse en el respaldo.\n- **En el suelo (sobre un cojín):** Siéntese en el borde de un cojín firme (de 7–8 cm de altura). Las piernas pueden colocarse simplemente frente a usted (una delante de la otra, sin cruzarlas) o un pie sobre el otro, con los dedos metidos entre el muslo y la pantorrilla para mayor estabilidad.\n- **Geometría del cuerpo:** Las rodillas deben apoyarse en el suelo, por debajo del nivel de las caderas, formando un triángulo estable como una montaña. Espalda recta, hombros relajados hacia abajo. Imagine que un hilo invisible lo jala suavemente hacia arriba desde la coronilla, con el mentón ligeramente inclinado.\n- **Posición de las manos:** Coloque las manos sobre las rodillas (palma derecha sobre la izquierda, pulgares tocándose levemente) o simplemente descanse las manos sobre las rodillas con los codos ligeramente separados."
+    },
+    "mudras": {
+      "title": "Opciones de posición de las manos",
+      "summary": "Colocaciones simples que sostienen la estabilidad y la alerta.",
+      "content": "## Opciones de posición de las manos\n\n- **Posición de las manos:** Coloque las manos sobre las rodillas (palma derecha sobre la izquierda, pulgares tocándose levemente) o simplemente descanse las manos sobre las rodillas con los codos ligeramente separados."
+    },
+    "stage2": {
+      "title": "Práctica básica: Conciencia clara de la respiración",
+      "summary": "Cuenta respiraciones, añade etiquetas suaves y luego descansa en silencio.",
+      "content": "## Práctica básica: Conciencia clara de la respiración\n\nLa tarea principal es enfocarse en las sensaciones del paso del aire por los orificios nasales.\n\n- **Etapa 1: Conteo.** Para evitar que la mente divague, cuente las inhalaciones y exhalaciones según el esquema: del 1 al 10; luego en orden inverso del 9 al 2; luego 3–8; 7–4; 5–6; y finalmente solo 5. *Regla importante:* Si se distrajo con sus pensamientos por más de 2 segundos, comience honestamente todo el conteo de nuevo (del 1 al 10).\n- **Etapa 2: Etiquetas mentales.** Una vez dominado el conteo, dígase simplemente «Inhalo» en la inhalación y «Exhalo» en la exhalación, siguiendo las sensaciones.\n- **Etapa 3: Silencio.** Deje de pronunciar las palabras gradualmente, haciendo pausas durante varios ciclos, hasta que comience a observar la respiración en completo silencio."
+    },
+    "stage3": {
+      "title": "Organización de las sesiones regulares",
+      "summary": "Practica a diario con intención, un temporizador y minutos conscientes cada hora.",
+      "content": "## Organización de las sesiones regulares\n\n- **Regularidad y esfuerzo:** Practique cada día un mínimo de 15 minutos (con posibilidad de aumentar gradualmente a 30–60 minutos). Se requiere una inversión de energía suave pero diligente en cada segundo de atención.\n- **Condiciones:** Encuentre un lugar tranquilo y use un temporizador con un sonido suave para que el cerebro no se preocupe por el tiempo. Es deseable crear un «rincón» acogedor con luz tenue donde no hará nada más que estos ejercicios. Practique la atención plena en la vida cotidiana: al menos un minuto cada hora, devuelva la atención a la respiración y al momento presente."
+    },
+    "stage4": {
+      "title": "Trabajo con obstáculos y distracciones",
+      "summary": "Suelta las reacciones y afronta preocupación y emociones intensas con calma.",
+      "content": "## Trabajo con obstáculos y distracciones\n\nDurante las sesiones, el cerebro inevitablemente se distraerá. Todos los pensamientos o molestias se denominan «reacciones».\n\n- **Método básico:** Imagine que un pensamiento es una cuerda que usted sostiene. Simplemente «suelte su extremo de la cuerda», congélese interiormente, no luche contra el pensamiento, y este desaparecerá.\n- **Preocupación y ansiedad:** Si el cuerpo quiere moverse, acepte valientemente ese malestar y no se mueva. Aplique la técnica de los pequeños pasos: prométase mantener el foco solo durante *una respiración* o solo *un segundo*, y repita.\n- **Pensamientos intrusivos y emociones fuertes:** Traslade la atención hacia la emoción misma. Obsérvela desde fuera: dígase «esto no soy yo», «esto es temporal», «esto es simplemente tensión interna». Si la emoción no desaparece, trátela con cuidado — desee mentalmente a ese estado paz y sanación."
+    },
+    "agitation": {
+      "title": "Manejo de preocupación y ansiedad",
+      "summary": "Permanece quieto y comprométete respiración a respiración cuando haya agitación.",
+      "content": "## Manejo de preocupación y ansiedad\n\n- **Preocupación y ansiedad:** Si el cuerpo quiere moverse, acepte valientemente ese malestar y no se mueva. Aplique la técnica de los pequeños pasos: prométase mantener el foco solo durante *una respiración* o solo *un segundo*, y repita."
+    },
+    "lethargy": {
+      "title": "Manejo de la somnolencia",
+      "summary": "Despierta la mente cuando aparece sueño y vuelve a la respiración.",
+      "content": "## Manejo de la somnolencia\n\n- **Somnolencia:** Si el cerebro se está adormeciendo, frote enérgicamente sus lóbulos auriculares hasta sentir calor, o lávese la cara con agua fría. Haga una serie de inhalaciones-exhalaciones rápidas y cortas, o inhale profundamente y contenga el aliento."
+    },
+    "stage5": {
+      "title": "Etapas avanzadas: Flujo y ecuanimidad",
+      "summary": "Percibe la experiencia como una cinta y pisa el freno interior al deseo.",
+      "content": "## Etapas avanzadas: Flujo y ecuanimidad\n\nA medida que su mente se vuelva más estable, podrá aplicar técnicas más profundas:\n\n- **La percepción como cinta transportadora:** Imagine que todas sus sensaciones son un flujo. Su tarea es notarlas en el momento en que surgen, pero sin aferrarse ni «girar la cabeza» para seguirlas. Encuentra un pensamiento — lo suelta — espera el siguiente.\n- **El freno interior (Ecuanimidad):** Aprenda a detener el impulso automático del cerebro hacia nuevas impresiones. Sienta la autosuficiencia del momento presente, en el que nada necesita ser cambiado o añadido."
+    },
+    "stage6": {
+      "title": "Etapas avanzadas: Concentración",
+      "summary": "Reúne toda la atención en la respiración sin huecos.",
+      "content": "## Etapas avanzadas: Concentración\n\n- **El acelerador (Concentración continua):** Reúna toda la atención exclusivamente en la respiración, sin dejar huecos. Siga con cuidado: el inicio de la inhalación — su mitad — su fin — la micro-pausa — el inicio de la exhalación — el medio — el fin — la pausa. El objetivo es mantener esta atención ininterrumpida durante 5 minutos sin ninguna distracción de más de 1 segundo."
+    }
+  },
+  "achievements": {
+    "first_step": {
+      "name": "Primer paso",
+      "description": "Completa tu primera meditación"
+    },
+    "weekly_warrior": {
+      "name": "Guerrero semanal",
+      "description": "Medita 7 días seguidos"
+    },
+    "mindful_month": {
+      "name": "Mes consciente",
+      "description": "Alcanza una racha de 30 días"
+    },
+    "committed": {
+      "name": "Comprometido",
+      "description": "Completa 30 sesiones de meditación"
+    },
+    "dedicated": {
+      "name": "Dedicado",
+      "description": "Completa 100 sesiones de meditación"
+    },
+    "knowledge_seeker": {
+      "name": "Buscador de conocimiento",
+      "description": "Completa todas las lecciones (1–11)."
+    },
+    "beginner_reader": {
+      "name": "Lector principiante",
+      "description": "Completa todas las lecciones para principiantes (1–4).",
+      "emoji": "🌱"
+    },
+    "intermediate_reader": {
+      "name": "Lector intermedio",
+      "description": "Completa todas las lecciones intermedias (5–7).",
+      "emoji": "🗻"
+    },
+    "advanced_reader": {
+      "name": "Lector avanzado",
+      "description": "Completa todas las lecciones avanzadas (8–11).",
+      "emoji": "🪬"
+    }
   }
 }

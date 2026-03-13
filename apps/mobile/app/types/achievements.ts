@@ -17,7 +17,6 @@ export interface Achievement {
 
 export interface AchievementsData {
   achievements: Achievement[];
-  completedLessons?: string[];
   version: number;
 }
 
@@ -48,6 +47,7 @@ export type AchievementEvent =
         completedLessons?: number;
         totalLessons?: number;
         categoryId?: string;
+        category?: 'beginner' | 'intermediate' | 'advanced';
       };
     };
 

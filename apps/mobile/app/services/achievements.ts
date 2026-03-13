@@ -1,6 +1,7 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { ACHIEVEMENTS_KEY, getStreaks } from './storage';
 import type { Streaks } from './storage';
+import { getCompletedLessonIds } from './lessonCompletion';
 import type {
   Achievement,
   AchievementDefinition,
@@ -10,8 +11,18 @@ import type {
   AchievementWithDefinition,
 } from '../types/achievements';
 
-const ACHIEVEMENTS_VERSION = 1;
-const BASIC_LESSON_IDS = ['1', '2', '3', '4', '5', '6'];
+const ACHIEVEMENTS_VERSION = 2;
+// Lesson ID groupings by difficulty (glossary removed, total 11 lessons)
+const BEGINNER_LESSON_IDS = ['1', '2', '3', '4'];
+const INTERMEDIATE_LESSON_IDS = ['5', '6', '7'];
+const ADVANCED_LESSON_IDS = ['8', '9', '10', '11'];
+const ALL_LESSON_IDS = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11'];
+const SECTION_UNLOCKS: Record<string, string[]> = {
+  beginner_category: BEGINNER_LESSON_IDS,
+  intermediate_category: INTERMEDIATE_LESSON_IDS,
+  advanced_category: ADVANCED_LESSON_IDS,
+  all_lessons: ALL_LESSON_IDS,
+};
 
 export const ACHIEVEMENT_DEFINITIONS: AchievementDefinition[] = [
   {
@@ -55,12 +66,36 @@ export const ACHIEVEMENT_DEFINITIONS: AchievementDefinition[] = [
     unlockValue: 100,
   },
   {
-    id: 'student',
-    name: 'Student of Stillness',
-    emoji: '📚',
-    description: 'Complete all basic meditation lessons',
+    id: 'beginner_reader',
+    name: 'Beginner Reader',
+    emoji: '🌱',
+    description: 'Complete all beginner lessons',
     unlockType: 'lesson_complete',
-    unlockValue: 'all_basics',
+    unlockValue: 'beginner_category',
+  },
+  {
+    id: 'intermediate_reader',
+    name: 'Intermediate Reader',
+    emoji: '🗻',
+    description: 'Complete all intermediate lessons',
+    unlockType: 'lesson_complete',
+    unlockValue: 'intermediate_category',
+  },
+  {
+    id: 'advanced_reader',
+    name: 'Advanced Reader',
+    emoji: '🪬',
+    description: 'Complete all advanced lessons',
+    unlockType: 'lesson_complete',
+    unlockValue: 'advanced_category',
+  },
+  {
+    id: 'knowledge_seeker',
+    name: 'Knowledge Seeker',
+    emoji: '✨',
+    description: 'Complete all meditation lessons',
+    unlockType: 'lesson_complete',
+    unlockValue: 'all_lessons',
   },
 ];
 
@@ -70,7 +105,6 @@ function buildDefaultData(): AchievementsData {
       id: definition.id,
       unlocked: false,
     })),
-    completedLessons: [],
     version: ACHIEVEMENTS_VERSION,
   };
 }
@@ -93,11 +127,8 @@ function mergeWithDefaults(raw?: Partial<AchievementsData>): AchievementsData {
     return { id: definition.id, unlocked: false };
   });
 
-  const completedLessons = raw.completedLessons || [];
-
   return {
     achievements: mergedAchievements,
-    completedLessons,
     version: ACHIEVEMENTS_VERSION,
   };
 }
@@ -153,10 +184,12 @@ function shouldUnlockAchievement(
     case 'streak_days':
       return streaks.currentStreak >= Number(definition.unlockValue);
     case 'lesson_complete': {
-      if (definition.unlockValue === 'all_basics') {
-        return BASIC_LESSON_IDS.every((lessonId) => completedLessons.has(lessonId));
+      const unlockValue = String(definition.unlockValue);
+      const requiredLessons = SECTION_UNLOCKS[unlockValue];
+      if (requiredLessons) {
+        return requiredLessons.every((lessonId) => completedLessons.has(lessonId));
       }
-      return completedLessons.has(String(definition.unlockValue));
+      return completedLessons.has(unlockValue);
     }
     default:
       return false;
@@ -175,16 +208,8 @@ export async function checkAndUnlockAchievements(
     }
   }
   const data = await getAchievementsData();
-  const completedLessons = new Set(data.completedLessons || []);
-  let lessonsUpdated = false;
-
-  if (event.type === 'lesson_complete') {
-    const lessonId = String(event.metadata.lessonId);
-    if (!completedLessons.has(lessonId)) {
-      completedLessons.add(lessonId);
-      lessonsUpdated = true;
-    }
-  }
+  const completedLessonIds = await getCompletedLessonIds();
+  const completedLessons = new Set(completedLessonIds);
 
   const now = new Date().toISOString();
   const newlyUnlocked: AchievementDefinition[] = [];
@@ -206,10 +231,9 @@ export async function checkAndUnlockAchievements(
     return stored;
   });
 
-  if (newlyUnlocked.length > 0 || lessonsUpdated) {
+  if (newlyUnlocked.length > 0) {
     await saveAchievementsData({
       achievements: updatedAchievements,
-      completedLessons: Array.from(completedLessons),
       version: ACHIEVEMENTS_VERSION,
     });
   }
@@ -246,10 +270,12 @@ export async function getAchievementProgress(id: string): Promise<AchievementPro
       };
     }
     case 'lesson_complete': {
-      const completed = data.completedLessons || [];
-      const required = BASIC_LESSON_IDS.length;
+      const completedIds = await getCompletedLessonIds();
+      const unlockValue = String(definition.unlockValue);
+      const requiredIds = SECTION_UNLOCKS[unlockValue] || [unlockValue];
+      const required = requiredIds.length;
       const current = Math.min(
-        BASIC_LESSON_IDS.filter((lessonId) => completed.includes(lessonId)).length,
+        requiredIds.filter((lessonId) => completedIds.includes(lessonId)).length,
         required,
       );
       return {
@@ -261,11 +287,6 @@ export async function getAchievementProgress(id: string): Promise<AchievementPro
     default:
       return null;
   }
-}
-
-export async function isLessonCompleted(lessonId: string): Promise<boolean> {
-  const data = await getAchievementsData();
-  return (data.completedLessons || []).includes(String(lessonId));
 }
 
 export async function resetAchievements(): Promise<void> {

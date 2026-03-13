@@ -9,5 +9,112 @@
     "lessons": "Leçons",
     "activity": "Mon Activité",
     "preset": "Préréglages"
+  },
+  "lessons": {
+    "markAsComplete": "Marquer comme terminé",
+    "completed": "Terminé",
+    "saving": "Enregistrement...",
+    "pageTitle": "Leçons de méditation",
+    "categories": {
+      "beginner": "Débutant",
+      "intermediate": "Intermédiaire",
+      "advanced": "Avancé"
+    },
+    "anapanasati": {
+      "title": "Guide pratique de la méditation sur la respiration",
+      "summary": "Entraîne-toi à ne rien faire et à rester présent quand des réactions surgissent.",
+      "content": "# Guide pratique de la méditation sur la respiration\n\n## L'essence de la pratique : L'art de « ne rien faire »\n\nLa méditation n'est pas simplement une relaxation — c'est l'entraînement d'une compétence essentielle : la capacité à ne rien faire et à rester dans le moment présent. Lorsque le corps s'immobilise, les réactions automatiques du cerveau (angoisses, pensées, désirs) peuvent s'intensifier. Notre esprit, comme notre corps, a besoin d'un entraînement délibéré ; sans lui, il devient une source de stress. L'objectif de la pratique est d'apprendre à ne pas suivre les pensées automatiques, mais à investir l'attention dans la gestion de son propre état."
+    },
+    "stage1": {
+      "title": "Préparation et entrée dans la pratique",
+      "summary": "Ralentis, scanne les six sens, évalue ton état et lâche passé/futur.",
+      "content": "## Préparation et entrée dans la pratique\n\nAvant de commencer l'exercice principal, il est nécessaire de préparer le cerveau (cela prend de 10 secondes à 2 minutes) :\n\n- **Ralentissement :** Asseyez-vous droit et prenez la décision intérieure de vous calmer et de rester immobile.\n- **Balayage (6 canaux de perception) :** Promenez votre attention à travers vos sens. Remarquez les couleurs et les formes derrière vos yeux fermés, écoutez les sons ou le silence, prenez conscience des odeurs et des goûts, ressentez le contact de votre corps avec la surface et la température. Enfin, portez attention à vos pensées et émotions, en les observant simplement comme des objets.\n- **Évaluation de l'état :** Reconnaissez honnêtement votre humeur actuelle (joie, irritation, apathie) et trouvez les zones de tension dans votre corps.\n- **Lâcher prise :** Laissez mentalement de côté toutes les pensées sur le passé et le futur, en déplaçant le focus vers le centre — vers votre souffle."
+    },
+    "posture": {
+      "title": "Position correcte du corps",
+      "summary": "Posture équilibrée : stable, éveillée, détendue.",
+      "content": "## Position correcte du corps\n\nUne posture correcte crée le fondement physiologique du calme. Le principe clé est le « juste milieu » : ni trop détendu (pour ne pas s'endormir), ni trop tendu (pour ne pas être distrait).\n\n- **Sur une chaise :** Asseyez-vous sur un siège plat, le dos droit et ne s'appuyant pas sur le dossier.\n- **Au sol (sur un coussin) :** Asseyez-vous sur le bord d'un coussin ferme (7–8 cm de hauteur). Les jambes peuvent simplement être posées devant vous (l'une devant l'autre, sans se croiser) ou un pied placé sur l'autre, les orteils glissés entre la cuisse et le mollet pour la stabilité.\n- **Géométrie du corps :** Les genoux doivent reposer sur le sol, en dessous du niveau des hanches, formant un triangle stable comme une montagne. Dos droit, épaules abaissées. Imaginez qu'un fil invisible vous tire doucement vers le haut depuis le sommet de la tête, le menton légèrement baissé.\n- **Position des mains :** Posez les mains sur les genoux (paume droite sur la gauche, pouces se touchant légèrement) ou simplement posez les mains sur les genoux avec les coudes légèrement écartés."
+    },
+    "mudras": {
+      "title": "Options de position des mains",
+      "summary": "Placements simples qui soutiennent stabilité et vigilance.",
+      "content": "## Options de position des mains\n\n- **Position des mains :** Posez les mains sur les genoux (paume droite sur la gauche, pouces se touchant légèrement) ou simplement posez les mains sur les genoux avec les coudes légèrement écartés."
+    },
+    "stage2": {
+      "title": "Pratique de base : Conscience claire de la respiration",
+      "summary": "Compte les respirations, ajoute des étiquettes mentales puis passe au silence.",
+      "content": "## Pratique de base : Conscience claire de la respiration\n\nLa tâche principale est de se concentrer sur les sensations du passage de l'air dans les narines.\n\n- **Étape 1 : Comptage.** Pour éviter que l'esprit ne vagabonde, comptez les inspirations et expirations selon le schéma : de 1 à 10 ; puis en sens inverse de 9 à 2 ; puis 3–8 ; 7–4 ; 5–6 ; et enfin simplement 5. *Règle importante :* Si vous avez été distrait par vos pensées pendant plus de 2 secondes, recommencez honnêtement tout le comptage depuis le début (de 1 à 10).\n- **Étape 2 : Étiquettes mentales.** Une fois le comptage maîtrisé, dites simplement intérieurement « Inspiration » à l'inspiration et « Expiration » à l'expiration, en suivant les sensations.\n- **Étape 3 : Silence.** Cessez progressivement de prononcer les mots, faites des pauses de plusieurs cycles, jusqu'à ce que vous commenciez à observer la respiration dans un silence complet."
+    },
+    "stage3": {
+      "title": "Organisation des séances régulières",
+      "summary": "Pratique quotidienne avec minuterie et pauses de pleine conscience chaque heure.",
+      "content": "## Organisation des séances régulières\n\n- **Régularité et effort :** Pratiquez chaque jour pendant un minimum de 15 minutes (augmentation progressive possible jusqu'à 30–60 minutes). Un investissement d'énergie doux mais assidu est requis à chaque seconde d'attention.\n- **Conditions :** Trouvez un endroit calme et utilisez un minuteur avec un son doux pour que le cerveau ne s'inquiète pas du temps. Il est souhaitable de créer un « coin » confortable avec une lumière tamisée où vous ne ferez rien d'autre que ces exercices. Pratiquez la pleine conscience dans la vie quotidienne : au moins une minute chaque heure, ramenez l'attention vers la respiration et le moment présent."
+    },
+    "stage4": {
+      "title": "Travailler avec les obstacles et distractions",
+      "summary": "Lâche les réactions et accueille inquiétude ou émotions fortes avec calme.",
+      "content": "## Travailler avec les obstacles et les distractions\n\nPendant les séances, le cerveau sera inévitablement distrait. Toutes les pensées ou l'inconfort sont appelés « réactions ».\n\n- **Méthode de base :** Imaginez qu'une pensée est une corde que vous tenez. Contentez-vous de « lâcher votre bout de la corde », figez-vous intérieurement, ne combattez pas la pensée, et elle disparaîtra.\n- **Inquiétude et anxiété :** Si le corps veut bouger, acceptez courageusement cet inconfort et ne bougez pas. Appliquez la technique des petits pas : promettez-vous de maintenir le focus juste pour *une respiration* ou juste *une seconde*, et répétez.\n- **Pensées intrusives et émotions fortes :** Déplacez l'attention vers l'émotion elle-même. Observez-la de l'extérieur : dites-vous « ce n'est pas moi », « c'est temporaire », « c'est simplement une tension intérieure ». Si l'émotion ne passe pas, traitez-la avec bienveillance — souhaitez mentalement à cet état paix et guérison."
+    },
+    "agitation": {
+      "title": "Gérer l’inquiétude et l’anxiété",
+      "summary": "Reste immobile et engage-toi respiration par respiration quand l’agitation apparaît.",
+      "content": "## Gérer l’inquiétude et l’anxiété\n\n- **Inquiétude et anxiété :** Si le corps veut bouger, acceptez courageusement cet inconfort et ne bougez pas. Appliquez la technique des petits pas : promettez-vous de maintenir le focus juste pour *une respiration* ou juste *une seconde*, et répétez."
+    },
+    "lethargy": {
+      "title": "Gérer la somnolence",
+      "summary": "Réveille l’esprit et reviens au souffle quand la somnolence arrive.",
+      "content": "## Gérer la somnolence\n\n- **Somnolence :** Si le cerveau s’endort, frottez énergiquement vos lobes d’oreilles jusqu’à ressentir de la chaleur, ou lavez-vous le visage à l’eau froide. Faites une série d’inspirations-expirations rapides et courtes, ou inspirez profondément et retenez votre souffle."
+    },
+    "stage5": {
+      "title": "Étapes avancées : Flux et équanimité",
+      "summary": "Vois l’expérience comme un tapis roulant et appuie sur le frein intérieur du désir.",
+      "content": "## Étapes avancées : Flux et équanimité\n\nÀ mesure que votre esprit devient plus stable, vous pouvez appliquer des techniques plus profondes :\n\n- **La perception comme tapis roulant :** Imaginez que toutes vos sensations sont un flux. Votre tâche est de les remarquer au moment où elles surgissent, mais sans vous y accrocher ni « tourner la tête » pour les suivre. Vous rencontrez une pensée — vous la lâchez — vous attendez la suivante.\n- **Le frein intérieur (Équanimité) :** Apprenez à arrêter l’attrait automatique du cerveau vers de nouvelles impressions. Ressentez l’autosuffisance du moment présent, dans lequel rien n’a besoin d’être changé ou ajouté."
+    },
+    "stage6": {
+      "title": "Étapes avancées : Concentration",
+      "summary": "Rassemble toute l’attention sur le souffle sans lacunes.",
+      "content": "## Étapes avancées : Concentration\n\n- **La pédale d’accélérateur (Concentration continue) :** Rassemblez toute l’attention exclusivement sur la respiration, sans laisser de lacunes. Suivez attentivement : le début de l’inspiration — son milieu — sa fin — la micro-pause — le début de l’expiration — le milieu — la fin — la pause. L’objectif est de maintenir cette attention ininterrompue pendant 5 minutes sans aucune distraction de plus d’1 seconde."
+    }
+  },
+  "achievements": {
+    "first_step": {
+      "name": "Premier pas",
+      "description": "Termine ta première méditation"
+    },
+    "weekly_warrior": {
+      "name": "Guerrier hebdomadaire",
+      "description": "Médite 7 jours de suite"
+    },
+    "mindful_month": {
+      "name": "Mois attentif",
+      "description": "Atteins 30 jours d’affilée"
+    },
+    "committed": {
+      "name": "Engagé",
+      "description": "Termine 30 séances de méditation"
+    },
+    "dedicated": {
+      "name": "Dévoué",
+      "description": "Termine 100 séances de méditation"
+    },
+    "knowledge_seeker": {
+      "name": "Chercheur de connaissance",
+      "description": "Termine toutes les leçons (1–11)."
+    },
+    "beginner_reader": {
+      "name": "Lecteur débutant",
+      "description": "Termine toutes les leçons débutant (1–4).",
+      "emoji": "🌱"
+    },
+    "intermediate_reader": {
+      "name": "Lecteur intermédiaire",
+      "description": "Termine toutes les leçons intermédiaires (5–7).",
+      "emoji": "🗻"
+    },
+    "advanced_reader": {
+      "name": "Lecteur avancé",
+      "description": "Termine toutes les leçons avancées (8–11).",
+      "emoji": "🪬"
+    }
   }
 }
