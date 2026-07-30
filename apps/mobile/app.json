@@ -15,7 +15,10 @@
     },
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.monkmode.mobile"
+      "bundleIdentifier": "com.monkmode.mobile",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "package": "com.monkmode.mobile",
@@ -31,6 +34,11 @@
     },
     "plugins": [
       "expo-localization"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "cac213a1-0953-4118-a856-b343cc2ddcc7"
+      }
+    }
   }
 }
